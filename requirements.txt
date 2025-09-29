@@ -1,0 +1,6 @@
+pandas
+neo4j
+python-dotenv
+flask
+streamlit
+tqdm

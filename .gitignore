@@ -1,0 +1,33 @@
+# Ignore Python virtual environments
+venv/
+.cvenv/
+env/
+.venv/
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment settings
+.env
+
+# macOS system files
+.DS_Store
+
+# VSCode and IDE config
+.vscode/
+.idea/
+# Docker volumes and data
+neo4j_data/
+neo4j_logs/
+neo4j_import/
+neo4j_plugins/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
